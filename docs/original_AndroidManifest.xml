@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:versionCode="1"
+  android:versionName="1"
+  android:compileSdkVersion="37"
+  android:compileSdkVersionCodename="DEV"
+  package="org.chromium.webapk.a300c6563ff73dea7_v2"
+  platformBuildVersionCode="37"
+  platformBuildVersionName="DEV">
+  <uses-sdk
+    android:minSdkVersion="24"
+    android:targetSdkVersion="33">
+  </uses-sdk>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS">
+  </uses-permission>
+  <uses-permission android:name="android.permission.REORDER_TASKS">
+  </uses-permission>
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.VIEW">
+      </action>
+      <category android:name="android.intent.category.BROWSABLE">
+      </category>
+      <data android:scheme="https">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="android.support.customtabs.action.ACTION_MANAGE_TRUSTED_WEB_ACTIVITY_DATA">
+      </action>
+      <data android:scheme="https">
+      </data>
+    </intent>
+  </queries>
+  <application
+    android:label="@string/short_name"
+    android:icon="@mipmap/ic_launcher"
+    android:allowBackup="false"
+    android:supportsRtl="true">
+    <activity
+      android:theme="@0x01030010"
+      android:name="org.chromium.webapk.shell_apk.h2o.H2OTransparentLauncherActivity"
+      android:exported="true"
+      android:excludeFromRecents="true"
+      android:relinquishTaskIdentity="true">
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW">
+        </action>
+        <category android:name="android.intent.category.DEFAULT">
+        </category>
+        <category android:name="android.intent.category.BROWSABLE">
+        </category>
+        <data
+          android:scheme="https"
+          android:host="konk.world"
+          android:pathPrefix="">
+        </data>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.nfc.action.NDEF_DISCOVERED">
+        </action>
+        <category android:name="android.intent.category.DEFAULT">
+        </category>
+        <data
+          android:scheme="https"
+          android:host="konk.world"
+          android:pathPrefix="">
+        </data>
+      </intent-filter>
+    </activity>
+    <activity
+      android:theme="@0x01030010"
+      android:name="org.chromium.webapk.shell_apk.ManageDataLauncherActivity">
+    </activity>
+    <activity
+      android:theme="@style/SplashTheme"
+      android:name="org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity"
+      android:enabled="true"
+      android:exported="true"
+      android:screenOrientation="10"
+      android:relinquishTaskIdentity="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN">
+        </action>
+        <category android:name="android.intent.category.LAUNCHER">
+        </category>
+      </intent-filter>
+      <meta-data
+        android:name="android.app.shortcuts"
+        android:resource="@xml/shortcuts">
+      </meta-data>
+    </activity>
+    <activity
+      android:theme="@style/SplashTheme"
+      android:name="org.chromium.webapk.shell_apk.h2o.SplashActivity"
+      android:launchMode="2"
+      android:screenOrientation="10">
+    </activity>
+    <provider
+      android:name="org.chromium.webapk.shell_apk.h2o.SplashContentProvider"
+      android:exported="true"
+      android:authorities="org.chromium.webapk.a300c6563ff73dea7_v2.SplashContentProvider">
+    </provider>
+    <activity
+      android:theme="@0x01030010"
+      android:name="org.chromium.webapk.shell_apk.h2o.H2OMainActivity"
+      android:enabled="false"
+      android:exported="true"
+      android:excludeFromRecents="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN">
+        </action>
+        <category android:name="android.intent.category.LAUNCHER">
+        </category>
+      </intent-filter>
+      <meta-data
+        android:name="android.app.shortcuts"
+        android:resource="@xml/shortcuts">
+      </meta-data>
+    </activity>
+    <activity
+      android:theme="@style/PermissionRequestTheme"
+      android:name="org.chromium.webapk.shell_apk.NotificationPermissionRequestActivity">
+    </activity>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.shellApkVersion"
+      android:value="194">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.runtimeHost"
+      android:value="com.android.chrome">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.runtimeHostApplicationName"
+      android:value="Chrome">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.startUrl"
+      android:value="https://konk.world/play/">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.scope"
+      android:value="https://konk.world/">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.displayMode"
+      android:value="standalone">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.orientation"
+      android:value="any">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.themeColor"
+      android:value="-15131877L">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.darkThemeColor"
+      android:value="">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.backgroundColor"
+      android:value="-15461614L">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.darkBackgroundColor"
+      android:value="">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.defaultBackgroundColorId"
+      android:resource="@color/webapp_default_bg">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.iconId"
+      android:resource="@mipmap/app_icon">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.maskableIconId"
+      android:resource="@mipmap/maskable_app_icon">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.splashId"
+      android:resource="@drawable/splash_icon">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.isSplashIconMaskableBooleanId"
+      android:resource="@bool/is_splash_icon_maskable">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.distributor"
+      android:value="browser">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.iconUrlsAndIconMurmur2Hashes"
+      android:value="https://konk.world/assets/konk-app-icon-maskable-512.png 7470849267015831885">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.webManifestUrl"
+      android:value="https://konk.world/manifest.webmanifest">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.webManifestId"
+      android:value="https://konk.world/play/">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.appKey"
+      android:value="https://konk.world/play/">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.isArcChromeOs"
+      android:value="false">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.enableSiteSettingsShortcut"
+      android:value="true">
+    </meta-data>
+    <meta-data
+      android:name="org.chromium.webapk.shell_apk.hasCustomName"
+      android:value="false">
+    </meta-data>
+    <service
+      android:name="org.chromium.webapk.shell_apk.WebApkServiceFactory"
+      android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN">
+        </action>
+        <category android:name="android.intent.category.WEBAPK_API">
+        </category>
+      </intent-filter>
+    </service>
+    <service
+      android:name="org.chromium.webapk.shell_apk.IdentityService"
+      android:exported="true">
+      <intent-filter>
+        <action android:name="org.webapk.IDENTITY_SERVICE_API">
+        </action>
+      </intent-filter>
+    </service>
+  </application>
+</manifest>
